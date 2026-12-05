@@ -8,7 +8,8 @@ Build your own nation from the ground up, manage a growing economy, expand your 
 
 ## Have an idea?
 [Share your ideas and suggestions with us!](https://tally.so/r/NqWeEW)
-
+## Found a bug?
+[Report a Bug](https://tally.so/r/rDAxp5)
 
 ## Features
 
