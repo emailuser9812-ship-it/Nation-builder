@@ -6,6 +6,10 @@
 
 Build your own nation from the ground up, manage a growing economy, expand your territory, research advanced technologies, construct massive industrial facilities, and command a powerful military. Compete against rival nations, develop advanced chemical and nuclear technologies, and fight for global supremacy.
 
+#(Suggestions Here)[https://tally.so/r/NqWeEW]
+#
+
+
 ## Features
 
 - **Nation Building:** Construct cities, residential zones, farms, power plants, factories, research laboratories, and more.
