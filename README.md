@@ -52,7 +52,7 @@ Build your own nation from the ground up, manage a growing economy, expand your 
 | Ctrl + F | Open the current tab's search bar |
 
 ## Installation
-Installation = https://www.python.org/ftp/python/3.11.0/?utm_source=chatgpt.com
+Installation = https://www.python.org/ftp/python/3.11.0
 1. Install Python.
 2. Install the required dependencies:
 
