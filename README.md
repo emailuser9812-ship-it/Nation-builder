@@ -6,8 +6,8 @@
 
 Build your own nation from the ground up, manage a growing economy, expand your territory, research advanced technologies, construct massive industrial facilities, and command a powerful military. Compete against rival nations, develop advanced chemical and nuclear technologies, and fight for global supremacy.
 
-#(Suggestions Here)[https://tally.so/r/NqWeEW]
-#
+## Have an idea?
+[Share your ideas and suggestions with us!](https://tally.so/r/NqWeEW)
 
 
 ## Features
